@@ -1,0 +1,1 @@
+Solana makes a dollar split into a thousand tips, and every one still lands in under a second.
